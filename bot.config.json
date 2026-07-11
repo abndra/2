@@ -1,0 +1,22 @@
+{
+  "botName": "2",
+  "storeName": "فيلورا",
+  "storeSlug": "ف",
+  "railwayServerName": "2",
+  "endpoints": [
+    "GET /status",
+    "POST /send",
+    "POST /restart",
+    "POST /logout"
+  ],
+  "requiredVariables": [
+    "SERVICE_TOKEN"
+  ],
+  "optionalVariables": [
+    "GROQ_API_KEY",
+    "BOT_NAME",
+    "SYSTEM_PROMPT",
+    "GROQ_MODEL"
+  ],
+  "prompt": "أنت 2، وكيل واتساب ذكي لمتجر فيلورا. أجب بالعربية بوضوح، لا تخترع معلومات غير موجودة، وحوّل للمالك عند الحاجة."
+}
